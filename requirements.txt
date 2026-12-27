@@ -1,4 +1,2 @@
-torch
-transformers
-numpy
-pytest
+# No additional runtime dependencies beyond the official benchmark environment.
+# For Colab T4, run: python benchmark/setup_t4.py
