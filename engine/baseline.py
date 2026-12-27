@@ -45,6 +45,13 @@ class BaselineEngine:
         req.generated_ids.append(token)
         emit(req.request_id, token)
 
+    def _select_prefill(self):
+      for req in self.active:
+        if not req.prefill_done:
+            return req
+
+      return None
+    
     @torch.inference_mode()
     def step(self, arrivals, emit):
 
@@ -65,27 +72,27 @@ class BaselineEngine:
 
                 self._commit(req, logits, emit)
 
-        # 4. Process one chunk for the oldest prefilling request.
-        for req in self.active:
-            if not req.prefill_done:
+        # 4. Process one prefill chunk.
 
-                start = req.prefill_cursor
+        req = self._select_prefill()
 
-                end = min(
-                    start + self.chunk_size,
-                    len(req.prompt_ids)
-                )
+        if req is not None:
 
-                logits = self._forward(
-                    req, req.prompt_ids[start:end]
-                )
+            start = req.prefill_cursor
 
-                req.prefill_cursor = end
+            end = min(
+            start + self.chunk_size,
+            len(req.prompt_ids)
+            )
 
-                if req.prefill_done:
-                    self._commit(req, logits, emit)
+            logits = self._forward(
+              req, req.prompt_ids[start:end]
+            )
 
-                break
+            req.prefill_cursor = end
+
+            if req.prefill_done:
+               self._commit(req, logits, emit)
 
         # 5. Remove completed requests.
         self.active = [
