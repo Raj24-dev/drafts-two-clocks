@@ -161,7 +161,15 @@ def main():
                     "Prefill reorders:",
                     getattr(engine, "prefill_reorders", 0)
                 )
+                print(
+                     "Batched forwards:",
+                     getattr(engine, "batched_forwards", 0)
+                     )
 
+                print(
+                     "Decode forwards saved:",
+                      getattr(engine, "decode_forwards_saved", 0)
+                     )
                 trials.append(result)
 
                 output_path.write_text(
@@ -173,6 +181,8 @@ def main():
                 ), "Token mismatch detected"
 
     print("\nSaved:", output_path)
+
+    
 
 
 if __name__ == "__main__":

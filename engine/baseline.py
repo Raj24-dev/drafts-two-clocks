@@ -15,6 +15,18 @@ class BaselineEngine:
         self.active = []
 
         self.chunk_size = 128
+    def _decode_active(self, emit):
+
+        for req in self.active:
+
+            if req.prefill_done and not req.finished:
+
+                logits = self._forward(
+                   req, [req.generated_ids[-1]]
+                )
+
+                self._commit(req, logits, emit)
+
 
     def _forward(self, req, ids):
         input_ids = torch.tensor(
@@ -63,15 +75,8 @@ class BaselineEngine:
         while self.waiting and len(self.active) < self.max_active:
             self.active.append(self.waiting.popleft())
 
-        # 3. Decode one token for each decoding request.
-        for req in self.active:
-            if req.prefill_done and not req.finished:
-                logits = self._forward(
-                    req, [req.generated_ids[-1]]
-                )
-
-                self._commit(req, logits, emit)
-
+        # 3. Decode active requests.
+        self._decode_active(emit)
         # 4. Process one prefill chunk.
 
         req = self._select_prefill()
