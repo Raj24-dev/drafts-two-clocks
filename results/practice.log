@@ -1,0 +1,227 @@
+
+Workload: burst Variant: baseline Trial: 1
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 8292.371048000641,
+  "makespan_ms": 12193.008613001439,
+  "peak_allocated_mib": 3071.0244140625
+}
+Pruned prefills: 0
+Prefill reorders: 0
+Batched forwards: 0
+Decode forwards saved: 0
+
+Workload: burst Variant: baseline Trial: 2
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 8183.973012000715,
+  "makespan_ms": 12204.74548799939,
+  "peak_allocated_mib": 3071.0244140625
+}
+Pruned prefills: 0
+Prefill reorders: 0
+Batched forwards: 0
+Decode forwards saved: 0
+
+Workload: burst Variant: baseline Trial: 3
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 7825.454275998491,
+  "makespan_ms": 12097.481069999048,
+  "peak_allocated_mib": 3071.0244140625
+}
+Pruned prefills: 0
+Prefill reorders: 0
+Batched forwards: 0
+Decode forwards saved: 0
+
+Workload: burst Variant: optimized Trial: 1
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 2726.519956000411,
+  "makespan_ms": 4060.5485570013116,
+  "peak_allocated_mib": 3179.4287109375
+}
+Pruned prefills: 18
+Prefill reorders: 6
+Batched forwards: 50
+Decode forwards saved: 221
+
+Workload: burst Variant: optimized Trial: 2
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 2542.702058999348,
+  "makespan_ms": 3867.1644410005683,
+  "peak_allocated_mib": 3179.4287109375
+}
+Pruned prefills: 18
+Prefill reorders: 6
+Batched forwards: 50
+Decode forwards saved: 221
+
+Workload: burst Variant: optimized Trial: 3
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 3203.063943999732,
+  "makespan_ms": 4729.713943999741,
+  "peak_allocated_mib": 3179.4287109375
+}
+Pruned prefills: 18
+Prefill reorders: 6
+Batched forwards: 50
+Decode forwards saved: 221
+
+Workload: burst Variant: ablation Trial: 1
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 7288.442004000681,
+  "makespan_ms": 12032.181175000005,
+  "peak_allocated_mib": 3078.0791015625
+}
+Pruned prefills: 18
+Prefill reorders: 6
+Batched forwards: 0
+Decode forwards saved: 0
+
+Workload: burst Variant: ablation Trial: 2
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 7443.367640000142,
+  "makespan_ms": 11810.097413999756,
+  "peak_allocated_mib": 3078.0791015625
+}
+Pruned prefills: 18
+Prefill reorders: 6
+Batched forwards: 0
+Decode forwards saved: 0
+
+Workload: burst Variant: ablation Trial: 3
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 7710.610159001371,
+  "makespan_ms": 13196.33800200063,
+  "peak_allocated_mib": 3078.0791015625
+}
+Pruned prefills: 18
+Prefill reorders: 6
+Batched forwards: 0
+Decode forwards saved: 0
+
+Workload: pressure Variant: baseline Trial: 1
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 13042.82604699969,
+  "makespan_ms": 14466.980176001016,
+  "peak_allocated_mib": 3084.44921875,
+  "p95_worst_gap_ms": 459.8940739997488
+}
+Pruned prefills: 0
+Prefill reorders: 0
+Batched forwards: 0
+Decode forwards saved: 0
+
+Workload: pressure Variant: baseline Trial: 2
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 13099.238442999049,
+  "makespan_ms": 14510.22028800071,
+  "peak_allocated_mib": 3084.44921875,
+  "p95_worst_gap_ms": 579.7229480012902
+}
+Pruned prefills: 0
+Prefill reorders: 0
+Batched forwards: 0
+Decode forwards saved: 0
+
+Workload: pressure Variant: baseline Trial: 3
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 12852.373348999972,
+  "makespan_ms": 14258.88004800072,
+  "peak_allocated_mib": 3084.44921875,
+  "p95_worst_gap_ms": 454.86822400016536
+}
+Pruned prefills: 0
+Prefill reorders: 0
+Batched forwards: 0
+Decode forwards saved: 0
+
+Workload: pressure Variant: optimized Trial: 1
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 4135.9968719987955,
+  "makespan_ms": 5200.912720998531,
+  "peak_allocated_mib": 3232.83544921875,
+  "p95_worst_gap_ms": 107.38815100012289
+}
+Pruned prefills: 40
+Prefill reorders: 0
+Batched forwards: 59
+Decode forwards saved: 242
+
+Workload: pressure Variant: optimized Trial: 2
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 4849.163266000542,
+  "makespan_ms": 5951.645733000987,
+  "peak_allocated_mib": 3232.83544921875,
+  "p95_worst_gap_ms": 165.33447500114562
+}
+Pruned prefills: 40
+Prefill reorders: 0
+Batched forwards: 59
+Decode forwards saved: 242
+
+Workload: pressure Variant: optimized Trial: 3
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 4107.9716530001315,
+  "makespan_ms": 5125.301668000247,
+  "peak_allocated_mib": 3232.83544921875,
+  "p95_worst_gap_ms": 104.14511999988463
+}
+Pruned prefills: 40
+Prefill reorders: 0
+Batched forwards: 59
+Decode forwards saved: 242
+
+Workload: pressure Variant: ablation Trial: 1
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 12818.375570000935,
+  "makespan_ms": 14243.390136998642,
+  "peak_allocated_mib": 3074.0341796875,
+  "p95_worst_gap_ms": 406.9898710004054
+}
+Pruned prefills: 40
+Prefill reorders: 0
+Batched forwards: 0
+Decode forwards saved: 0
+
+Workload: pressure Variant: ablation Trial: 2
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 12850.1549230003,
+  "makespan_ms": 14613.523229998464,
+  "peak_allocated_mib": 3074.0341796875,
+  "p95_worst_gap_ms": 361.0263610007678
+}
+Pruned prefills: 40
+Prefill reorders: 0
+Batched forwards: 0
+Decode forwards saved: 0
+
+Workload: pressure Variant: ablation Trial: 3
+{
+  "exact_request_fraction": 1.0,
+  "p95_ttft_ms": 12792.006677998725,
+  "makespan_ms": 14646.862059000341,
+  "peak_allocated_mib": 3074.0341796875,
+  "p95_worst_gap_ms": 391.6386340006284
+}
+Pruned prefills: 40
+Prefill reorders: 0
+Batched forwards: 0
+Decode forwards saved: 0
+
+Saved: results/practice.json
